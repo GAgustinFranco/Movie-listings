@@ -30,9 +30,16 @@ header nav ul {
     gap: 30px;
     font-size: 17px;
     list-style: none;
+    text-decoration: none;
     margin: 0;
     padding: 0;
     margin-right: 120px;
+    color:azure;
+}
+header nav ul li:hover{
+    background-color: rgba(255, 255, 255, 0.2);
+    border-radius: 10px;
+
 }
 
 header nav ul li {
@@ -94,4 +101,7 @@ h2{
     margin-bottom:30px;
     color: azure;
     font-family: "Poppins", sans-serif;
+}
+a:visited {
+    color: azure;
 }
