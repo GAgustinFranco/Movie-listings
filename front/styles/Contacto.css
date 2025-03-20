@@ -7,3 +7,63 @@ p {
     color: azure;
     font-family: "Poppins", sans-serif;
 }
+h3 {
+    font-size: 18px !important;
+    font-family: "Poppins", sans-serif !important;
+}   
+h4 {
+    font-size: 17px !important;
+    font-family: "Poppins", sans-serif !important;
+}
+header nav ul {
+    list-style: none !important;
+    text-decoration: none !important;
+}
+header nav ul li:hover{
+    background-color: rgba(255, 255, 255, 0.2) !important;
+    border-radius: 10px !important;
+    list-style: none !important;
+    text-decoration: none !important;
+}
+.dropdown-menu {
+    display: none !important;
+    position: absolute !important;
+    background-color: rgb(57, 58, 58) !important;
+    color: white !important;
+    padding: 10px !important;
+    border-radius: 5px !important;
+    top: 100% !important;
+    min-width: 150px !important;
+    font-family: "Poppins", sans-serif !important;
+}
+.dropdown:hover .dropdown-menu {
+    display: block !important;
+}
+
+.dropdown-menu li {
+    padding: 8px !important; 
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2) !important;
+}
+
+.dropdown-menu li:last-child {
+    border-bottom: none !important;
+}
+
+.dropdown-menu li:hover {
+    background-color: #555 !important;
+}
+h2 {
+    margin-top: 20px !important;
+}
+
+.cardsLocation{
+    display: flex;
+    justify-content: space-evenly !important;   
+}
+
+.sucursales {
+    margin-left: 40px;
+    margin-top: 40px;
+    margin-bottom: 40px;
+    color: azure;
+}

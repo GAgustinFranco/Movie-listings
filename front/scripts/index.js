@@ -20,3 +20,4 @@ const renderCards = (data) => {
     
     container.innerHTML = movieCards;
 }
+
