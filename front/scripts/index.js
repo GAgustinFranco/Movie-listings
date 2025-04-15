@@ -1,6 +1,6 @@
 const renderCards = require("./renderCards");
 const axios = require ("axios");
-const URL = "https://students-api.up.railway.app/movies";
+const URL = "http://localhost:3000/movies";
 
 (async () => {
     try {

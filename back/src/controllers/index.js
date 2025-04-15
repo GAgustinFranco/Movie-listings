@@ -1,7 +1,12 @@
-const testController = (req, res) => {
-    res.status(200).send("Próximamente estarán disponibles los datos de películas");
+const {getMoviesServices} = require("../services/moviesServices")
+
+const moviesController = (req, res) => {
+
+    const movies = getMoviesServices();
+
+    res.status(200).send(movies);
 };
 
 module.exports = {
-    testController,
+    moviesController,
 }
