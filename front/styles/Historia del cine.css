@@ -10,11 +10,11 @@ body::after {
    content: "";
    position: absolute;
    background-color:rgb(100, 100, 100);
-   width: 190vh; /* Deja 30px de margen a cada lado */
+   width: 190vh; 
    height: 111vh; 
    top: 50%;
    left: 48.4%;
-   transform: translate(-50%, -50%); /* Centra completamente el fondo */
+   transform: translate(-50%, -50%); 
    z-index: -1;
    opacity: .5;
    margin-right: 30px;
