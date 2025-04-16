@@ -1,11 +1,6 @@
 const container = document.getElementById("movies-container");
 
 const renderCards = (data) => {
-
-    if (!container) {
-        console.error("El elemento con ID 'movies-container' no se encontró en el DOM.");
-        return;
-    }
     
     const movieCards = data.map(movie => `
         <div class = "movie-card">

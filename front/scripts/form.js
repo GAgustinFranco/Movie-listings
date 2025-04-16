@@ -1,12 +1,6 @@
-const container = document.getElementById("formContainer");
-
 const renderForm = () => {
 
     const container = document.getElementById("formContainer");
-    if (!container) {
-        console.error("El elemento con ID 'formContainer' no se encontró en el DOM.");
-        return;
-    }
 
     container.innerHTML = `
         <form id="movieForm">
@@ -39,6 +33,36 @@ const renderForm = () => {
             </div>
         </form>
         `
+    const form = document.getElementById("movieForm");
+    if (form){
+        form.addEventListener("submit", (event) => {
+            event.preventDefault();
+
+            const textInputs = form.querySelectorAll("input[type='text']");
+            let isValid = true;
+            let errorMessage ="";
+
+            textInputs.forEach((input) => {
+                if (!input.value.trim()){
+                    isValid = false;
+                    errorMessage += `${input.placeholder} es obligatorio. `;
+                }
+            });
+
+            const checkboxes = form.querySelectorAll("input[type='checkbox']:checked");
+            if (checkboxes.length === 0) {
+                isValid = false;
+                errorMessage += "Debes seleccionar al menos un género. "
+            }
+
+            if (!isValid ) {
+                alert(errorMessage);
+            } else {
+                //mandar los datos por acá
+            }
+        })
+    }
+
     const clearButton = document.getElementById("clearButton");
     if (clearButton) {
         clearButton.addEventListener("click", () => {
