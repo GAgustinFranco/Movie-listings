@@ -1,10 +1,14 @@
 const {getMoviesServices} = require("../services/moviesServices")
 
-const moviesController = (req, res) => {
+const moviesController = async (req, res) => {
+    try{
 
-    const movies = getMoviesServices();
+        const movies = await getMoviesServices();
 
-    res.status(200).send(movies);
+        res.status(200).json(movies);
+    } catch (error) {
+        res.status(500).json({message:"Error al obtener las películas", error})
+    }
 };
 
 module.exports = {
