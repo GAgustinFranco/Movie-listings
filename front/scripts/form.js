@@ -1,3 +1,4 @@
+const axios = require ("axios");
 const renderForm = () => {
 
     const container = document.getElementById("formContainer");
@@ -58,7 +59,38 @@ const renderForm = () => {
             if (!isValid ) {
                 alert(errorMessage);
             } else {
-                //mandar los datos por acá
+                const title = form.elements["title"].value.trim();
+                const year = parseInt(form.elements["year"].value.trim());
+                const director = form.elements["director"].value.trim();
+                const duration = form.elements["duration"].value.trim();
+                const rate = parseFloat(form.elements["rating"].value.trim());
+                const poster = form.elements["poster"].value.trim();
+
+                const genre = [];
+                const checkboxes = form.querySelectorAll("input[name='genre']:checked");
+                checkboxes.forEach(checkbox => {
+                genre.push(checkbox.value);
+            });
+
+                const newMovie = {
+                    title,
+                    year,
+                    director,
+                    duration,
+                    genre,
+                    rate,
+                    poster
+                };
+                
+            axios.post("http://localhost:3000/movies", newMovie)
+                .then((response) => {
+                    alert("Película creada con éxito!");
+                    form.reset();
+            })
+            .catch((error) => {
+                alert("Hubo un error al crear la película.");
+                console.error(error);
+            });
             }
         })
     }
