@@ -11,7 +11,7 @@ Movies listing es una aplicación que permite visualizar una lista de películas
 El backend maneja las operaciones CRUD con Express y Mongoose, mientras que el frontend consume la API usando Axios y renderiza las películas en tarjetas visuales.
 
 ## 🌟 Características
-
+```bash
 📜 Listado de películas con información detallada (título, director, año, rating, etc.).
 
 🎬 Formulario para agregar nuevas películas con validaciones.
@@ -23,11 +23,11 @@ El backend maneja las operaciones CRUD con Express y Mongoose, mientras que el f
 🎨 Interfaz moderna con HTML, CSS y Bootstrap.
 
 🔄 Comunicación entre frontend y backend mediante Axios.
-
+```
 ## 💻 Tecnologías Utilizadas
 
 ### Backend
-
+```bash
 Node.js
 
 Express.js
@@ -41,9 +41,10 @@ CORS
 Dotenv
 
 Nodemon (desarrollo)
+```
 
 ### Frontend
-
+```bash
 HTML5 / CSS3 / JavaScript
 
 Bootstrap
@@ -53,7 +54,7 @@ Axios
 Webpack
 
 Live Server
-
+```
 ## 📁 Estructura del Proyecto
 ```bash
 project/
