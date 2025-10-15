@@ -189,3 +189,7 @@ Agustín Franco Galvez
 📧 agustingalvez0901@gmail.com
 
 📍 Santa Fe (Capital), Argentina
+
+## 🪶 Licencia
+
+Este proyecto está bajo la licencia ISC.
