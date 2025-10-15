@@ -55,6 +55,7 @@ Webpack
 Live Server
 
 ## 📁 Estructura del Proyecto
+```bash
 project/
 │
 ├── back/
@@ -91,11 +92,13 @@ project/
 │   ├── Contacto.html
 │   ├── Historia del cine.html
 │   └── package.json
+```
 
 ## ⚙️ Instalación y Ejecución
+```bash
 1️⃣ Clona el repositorio
-git clone https://github.com/usuario/GAgustinFrancoMovies.git
-cd GAgustinFrancoMovies
+git clone https://github.com/usuario/Movie-listing.git
+cd Movie-listing
 
 2️⃣ Instala dependencias del backend
 cd back
@@ -118,26 +121,29 @@ npm start
 
 
 Esto abrirá automáticamente la aplicación en el navegador.
-
+```
 ## 🔐 Configuración
-
+```bash
 Crea un archivo .env dentro del directorio back/ con la siguiente variable:
 
 MONGO_URI=mongodb+srv://usuario:contraseña@cluster.mongodb.net/Movies
-
+```
 ## 🔁 Rutas del Backend
 ### Método	Ruta	    Descripción
-GET	        /movies	    Obtiene todas las películas
-POST	    /movies	    Crea una nueva película
-DELETE	    /movies/:id	Elimina una película por su ID
+```bash
+GET	        /movies	    Obtiene todas las películas.
+POST	    /movies	    Crea una nueva película.
+DELETE	    /movies/:id	Elimina una película por su ID.
+```
 
 ## 🖥️ Uso del Frontend
 ### Página principal
-
+```bash
 Muestra todas las películas obtenidas desde el backend.
+```
 
 ### Página de formulario
-
+```bash
 Permite crear nuevas películas completando todos los campos requeridos.
 
 Se valida que:
@@ -147,14 +153,16 @@ El año tenga 4 dígitos.
 Se seleccione al menos un género.
 
 Todos los campos estén completos.
+```
 
 ### Otras páginas
-
+```bash
 Historia del cine: información general sobre la evolución del cine.
 
 Contacto: información de contacto y sucursales.
-
+```
 ## 📦 Ejemplo de Peticiones
+```bash
 Crear película (POST)
 {
   "title": "Inception",
@@ -165,13 +173,16 @@ Crear película (POST)
   "rate": 8.8,
   "poster": "https://image.url/inception.jpg"
 }
+```
 
 ## 🧩 Problemas Comunes
+```bash
 Error	Causa posible	Solución
 MongooseError: connection failed	URI de MongoDB incorrecta o sin conexión	Verifica MONGO_URI en .env
 CORS error	Backend sin permisos de origen cruzado	Asegúrate de usar app.use(cors())
 400 Faltan datos obligatorios	Campos vacíos en el formulario	Completa todos los campos antes de enviar
 👨‍💻 Autor
+```
 
 Agustín Franco Galvez
 📧 agustingalvez0901@gmail.com
