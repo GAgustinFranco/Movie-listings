@@ -185,11 +185,12 @@ CORS error	Backend sin permisos de origen cruzado	Asegúrate de usar app.use(cor
 👨‍💻 Autor
 ```
 
+## 🪶 Licencia
+
+Este proyecto está bajo la licencia ISC.
+
 Agustín Franco Galvez
 📧 agustingalvez0901@gmail.com
 
 📍 Santa Fe (Capital), Argentina
 
-## 🪶 Licencia
-
-Este proyecto está bajo la licencia ISC.
